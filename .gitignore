@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+backend/__pycache__/
+
+# Environment and config files with secrets
+backend/config.json
+backend/jira_config.json
+backend/slack_config.json
+backend/api_keys.json
+
+# Uploads directory (contains user data and temporary files)
+uploads/
+analyze.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+dist/
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+Select

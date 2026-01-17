@@ -1,0 +1,5 @@
+{
+  "gemini_api_key": "YOUR-GEMINI-API-KEY-HERE",
+  "imgbb_api_key": "YOUR-IMGBB-API-KEY-HERE",
+  "serpapi_key": "YOUR-SERPAPI-KEY-HERE"
+}

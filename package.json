@@ -1,0 +1,23 @@
+{
+    "name": "simple-addon",
+    "version": "1.0.0",
+    "description": "A simple Adobe Express add-on with a web page",
+    "main": "src/index.html",
+    "scripts": {
+      "clean": "ccweb-add-on-scripts clean",
+      "build": "ccweb-add-on-scripts build",
+      "start": "ccweb-add-on-scripts start"
+    },
+    "keywords": [
+      "adobe-express",
+      "add-on"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+      "@adobe/ccweb-add-on-scripts": "^3.6.0",
+      "@spectrum-web-components/button": "^0.42.4",
+      "@spectrum-web-components/styles": "^0.42.4",
+      "@spectrum-web-components/theme": "^0.42.4"
+    }
+  }

@@ -1,0 +1,4 @@
+{
+  "slack_token": "xoxb-YOUR-SLACK-BOT-TOKEN-HERE",
+  "slack_channel": "YOUR-CHANNEL-ID-HERE"
+}
